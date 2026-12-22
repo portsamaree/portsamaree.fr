@@ -10,7 +10,7 @@
 
 ## Pages
 
-- [Présentation de l'app](https://portsamaree.fr/): ce que fait l'app, en français
+- [Présentation de l'appli](https://portsamaree.fr/): ce que fait l'appli, en français
 - [About the app, in English](https://portsamaree.fr/en/): the same page in English, with English harbour pages at /en/ports/
 - [Liste des ports](https://portsamaree.fr/ports/): les 200 ports couverts, par zone, avec une page par port (type d'accès, règle publiée, cotes, téléphone)
 - [Questions et réponses](https://portsamaree.fr/questions/): horaires, échouage, fiabilité des marées, montre, prix
